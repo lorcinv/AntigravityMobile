@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="open_home"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_home">
+        <intent
+            android:action="io.github.lorcinv.antigravity.ACTION_HOME"
+            android:targetPackage="io.github.lorcinv.antigravity"
+            android:targetClass="io.github.lorcinv.antigravity.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="reload_page"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_reload">
+        <intent
+            android:action="io.github.lorcinv.antigravity.ACTION_RELOAD"
+            android:targetPackage="io.github.lorcinv.antigravity"
+            android:targetClass="io.github.lorcinv.antigravity.MainActivity" />
+    </shortcut>
+</shortcuts>

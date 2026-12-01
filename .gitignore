@@ -1,0 +1,16 @@
+# Signing secrets (never commit)
+.android-signing/
+*.jks
+*.keystore
+
+# Android build outputs and release binaries (distributed via GitHub Releases)
+android/build/
+release/
+*.apk
+*.idsig
+
+# Python & OS temporary files
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
